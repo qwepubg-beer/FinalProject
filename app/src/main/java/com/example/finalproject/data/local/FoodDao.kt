@@ -9,16 +9,32 @@ import kotlinx.coroutines.flow.Flow
 @Dao
 interface FoodDao {
 
-    @Query("SELECT * FROM foods WHERE name LIKE '%' || :query || '%' ORDER BY protein DESC")
+    @Query("""
+        SELECT * FROM foods 
+        WHERE name LIKE '%' || :query || '%' 
+        ORDER BY CASE WHEN id <= 0 THEN 0 ELSE 1 END ASC, protein DESC, id DESC
+    """)
     fun searchByProtein(query: String): Flow<List<FoodEntity>>
 
-    @Query("SELECT * FROM foods WHERE name LIKE '%' || :query || '%' ORDER BY fat DESC")
+    @Query("""
+        SELECT * FROM foods 
+        WHERE name LIKE '%' || :query || '%' 
+        ORDER BY CASE WHEN id <= 0 THEN 0 ELSE 1 END ASC, fat DESC, id DESC
+    """)
     fun searchByFat(query: String): Flow<List<FoodEntity>>
 
-    @Query("SELECT * FROM foods WHERE name LIKE '%' || :query || '%' ORDER BY carbs DESC")
+    @Query("""
+        SELECT * FROM foods 
+        WHERE name LIKE '%' || :query || '%' 
+        ORDER BY CASE WHEN id <= 0 THEN 0 ELSE 1 END ASC, carbs DESC, id DESC
+    """)
     fun searchByCarbs(query: String): Flow<List<FoodEntity>>
 
-    @Query("SELECT * FROM foods WHERE name LIKE '%' || :query || '%' ORDER BY name ASC")
+    @Query("""
+        SELECT * FROM foods 
+        WHERE name LIKE '%' || :query || '%' 
+        ORDER BY CASE WHEN id <= 0 THEN 0 ELSE 1 END ASC, name ASC, id DESC
+    """)
     fun searchByName(query: String): Flow<List<FoodEntity>>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
@@ -30,6 +46,6 @@ interface FoodDao {
     @Query("SELECT COUNT(*) FROM foods")
     suspend fun count(): Int
 
-    @Query("SELECT COALESCE(MAX(id), 0) FROM foods")
-    suspend fun maxId(): Int
+    @Query("SELECT MIN(id) FROM foods")
+    suspend fun minId(): Int?
 }

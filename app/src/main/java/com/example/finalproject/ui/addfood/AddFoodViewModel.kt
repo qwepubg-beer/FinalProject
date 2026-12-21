@@ -21,9 +21,18 @@ class AddFoodViewModel @Inject constructor(
         onDone: () -> Unit
     ) {
         viewModelScope.launch {
-            val newId = foodDao.maxId() + 1
+            val minId = foodDao.minId()
+            // Если таблица пуста -> 0; если есть 1,2,3 (API) -> 0; если уже есть 0 -> -1, -2...
+            val newId = if (minId == null) 0 else minId - 1
+
             foodDao.insert(
-                FoodEntity(id = newId, name = name, protein = protein, fat = fat, carbs = carbs)
+                FoodEntity(
+                    id = newId,
+                    name = name,
+                    protein = protein,
+                    fat = fat,
+                    carbs = carbs
+                )
             )
             onDone()
         }
