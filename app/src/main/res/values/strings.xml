@@ -1,3 +1,24 @@
 <resources>
     <string name="app_name">FinalProject</string>
+    <string name="newProduct">Новый продукт</string>
+    <string name="name">Название</string>
+    <string name="protein100">Белки (г на 100 г)</string>
+    <string name="fat100">Жиры (г на 100 г)</string>
+    <string name="carbs100">Углеводы (г на 100 г)</string>
+    <string name="save">Сохранить</string>
+    <string name="searchName">Поиск по названию</string>
+    <string name="Protein">Белки</string>
+    <string name="Carbs">Углеводы</string>
+    <string name="Fat">Жиры</string>
+    <string name="NoProduct">Продукты не найдены</string>
+    <string name="AddProduct">Добавить продукт</string>
+    <string name="EatToday">Съедено за сегодня</string>
+    <string name="Goal">Цель БЖУ</string>
+    <string name="EatProduct">Съеденные продукты</string>
+    <string name="NoEatProductToday">Пока ничего не съедено</string>
+    <string name="AddEated">Добавить съеденное</string>
+    <string name="Quantity">Количество, г</string>
+    <string name="PInDay">Белки в день</string>
+    <string name="FInDay">Жиры в день</string>
+    <string name="CInDay">Углеводы в день</string>
 </resources>

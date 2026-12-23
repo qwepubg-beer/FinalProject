@@ -16,7 +16,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Новый продукт"
+            android:text="@string/newProduct"
             android:textAppearance="?attr/textAppearanceHeadlineSmall"
             android:textStyle="bold" />
 
@@ -27,7 +27,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:hint="Название">
+            android:hint="@string/name">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/etName"
@@ -44,7 +44,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:hint="Белки (г на 100 г)">
+            android:hint="@string/protein100">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/etProtein"
@@ -61,7 +61,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:hint="Жиры (г на 100 г)">
+            android:hint="@string/fat100">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/etFat"
@@ -78,7 +78,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:hint="Углеводы (г на 100 г)">
+            android:hint="@string/carbs100">
 
             <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/etCarbs"
@@ -94,7 +94,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="Сохранить" />
+            android:text="@string/save" />
 
     </LinearLayout>
 </ScrollView>

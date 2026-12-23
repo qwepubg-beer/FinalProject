@@ -47,7 +47,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Съедено за сегодня"
+                    android:text="@string/EatToday"
                     android:textAppearance="?attr/textAppearanceTitleMedium" />
 
                 <com.google.android.material.button.MaterialButton
@@ -55,7 +55,7 @@
                     style="@style/Widget.Material3.Button.TextButton"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Цель БЖУ" />
+                    android:text="@string/Goal" />
             </LinearLayout>
             <!-- Белки -->
             <LinearLayout
@@ -69,7 +69,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Белки"
+                    android:text="@string/Protein"
                     android:textAppearance="?attr/textAppearanceBodyMedium" />
 
                 <TextView
@@ -101,7 +101,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Жиры"
+                    android:text="@string/Fat"
                     android:textAppearance="?attr/textAppearanceBodyMedium" />
 
                 <TextView
@@ -133,7 +133,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Углеводы"
+                    android:text="@string/Carbs"
                     android:textAppearance="?attr/textAppearanceBodyMedium" />
 
                 <TextView
@@ -162,7 +162,7 @@
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="16dp"
         android:layout_marginTop="16dp"
-        android:text="Съеденные продукты"
+        android:text="@string/EatProduct"
         android:textAppearance="?attr/textAppearanceTitleMedium"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -187,7 +187,7 @@
         android:id="@+id/tvEmptyToday"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Пока ничего не съедено"
+        android:text="@string/NoEatProductToday"
         android:textAppearance="?attr/textAppearanceBodyLarge"
         android:visibility="gone"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -202,7 +202,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_margin="16dp"
-        android:contentDescription="Добавить съеденное"
+        android:contentDescription="@string/AddEated"
         android:src="@android:drawable/ic_input_add"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
